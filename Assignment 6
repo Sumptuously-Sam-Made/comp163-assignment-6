@@ -23,6 +23,12 @@ while True:
         for name in name_list:
             if not name.isalpha:
                 name_list.remove(name)
+        #Creates a phone number using for loops and .isdigit() for verification
+        for num in contact_list[1]:
+            if num.isdigit():
+                phone_number += num
+        phone_number = f"({phone_number[0]}{phone_number[1]}{phone_number[2]}) {phone_number[3]}{phone_number[4]}{phone_number[5]}-{phone_number[6]}{phone_number[7]}{phone_number[8]}{phone_number[9]}"
+        phone_number.replace("#", "")
         #Splits email and creates a list to remove extra spaces
         email_list = contact_list[2].split()
         for email in email_list:
