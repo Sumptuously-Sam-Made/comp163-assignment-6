@@ -36,5 +36,16 @@ while True:
                 email_list.remove(email)
         #Splits the address and uses a for loop to combine it
         address_list = contact_list[3].split()
+        for word in address_list:
+            #Differenciates state abbreviation from rest of address
+            count2 += 1
+            #Checking for state abbreviations
+            if len(word) == 2:
+                if word.isalpha():
+                    address_list[count2 - 1] = word.upper()
+            else:
+                address_list[count2 - 1] = word.title()
+        #Combines the finished product
+        final_address = " ".join(address_list)
     else:
         break
