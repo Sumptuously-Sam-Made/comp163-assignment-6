@@ -47,5 +47,34 @@ while True:
                 address_list[count2 - 1] = word.title()
         #Combines the finished product
         final_address = " ".join(address_list)
+
+        #Only prints "CONTACT DIRECTORY" once
+        if contactcount == 0:
+            print()
+            print("\n=== CONTACT DIRECTORY ===")
+        print()
+        #Counts each iteration
+        contactcount += 1
+        #Displays values
+        print(f"CONTACT {contactcount}:")
+        print(f"{'Name:':10}{" ".join(name_list).title()}")
+        print(f"{'Phone:':10}{phone_number}")
+        print(f"{'Email:':10}{" ".join(email_list).lower()}")
+        print(f"{'Address:':10}{final_address}")
+        #Saves values to be printed later
+        if len(name_list) > 2:
+            printer_list.append((f"{name_list[2].title() + ', '+ name_list[0].title() + " " + name_list[1].title():<30}{phone_number:<20}{contact_list[2].lower()}"))
+        else:
+            printer_list.append((f"{name_list[-1].title() + ', '+ name_list[0].title():<30}{phone_number:<20}{contact_list[2].lower()}"))
+        contact_input = input()
     else:
+        #Prints when the loop is finished
+        print()
+        print("=== DIRECTORY SUMMARY ===")
+        print(f"Total contacts processed: {contactcount}")
+        print()
         break
+#Uses printer value from previous lines to output each contact
+print("=== FORMATTED FOR PRINTING ===")
+for printer_value in printer_list:
+    print(printer_value)
