@@ -18,3 +18,17 @@ while True:
         part_list = []
         #Splits the contact list by "|" so calculations can be made
         contact_list = contact_input.split("|")
+        #Splits name and creates a list to remove extra spaces
+        name_list = contact_list[0].split()
+        for name in name_list:
+            if not name.isalpha:
+                name_list.remove(name)
+        #Splits email and creates a list to remove extra spaces
+        email_list = contact_list[2].split()
+        for email in email_list:
+            if not email.isalpha:
+                email_list.remove(email)
+        #Splits the address and uses a for loop to combine it
+        address_list = contact_list[3].split()
+    else:
+        break
