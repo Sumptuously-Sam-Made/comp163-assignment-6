@@ -1,6 +1,6 @@
 # comp163-assignment-6
 
-##How Does It Work?
+## How Does It Work?
 My code uses the string methods:
 .split() - Separate name parts and address components
 .join() - Reassemble cleaned address components
@@ -12,5 +12,5 @@ My code uses the string methods:
 .isdigit() - Extract phone number digits
 .isalpha() - Identify state abbreviations
 
-##AI Assitance?
+## AI Assitance?
 I used AI to help me better understand the usage of some string methods
